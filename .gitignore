@@ -60,17 +60,9 @@ v2/mars_cyclegan_v2/data/testB/*.jpg
 # ── CycleGAN results (regeneratable from checkpoint) ─────────
 v2/mars_cyclegan_v2/results/
 
-# ── CycleGAN checkpoints — ALL via git ───────────────────────
-# epoch_050.pth is 324 MB (over GitHub 100 MB limit)
-# Upload via GitHub Releases instead
-v2/mars_cyclegan_v2/checkpoints/epoch_010.pth
-v2/mars_cyclegan_v2/checkpoints/epoch_020.pth
-v2/mars_cyclegan_v2/checkpoints/epoch_030.pth
-v2/mars_cyclegan_v2/checkpoints/epoch_040.pth
-v2/mars_cyclegan_v2/checkpoints/epoch_050.pth
+# ── CycleGAN checkpoints (324 MB each, over GitHub 100 MB limit) ──
+# Upload epoch_050.pth via GitHub Releases instead
+v2/mars_cyclegan_v2/checkpoints/*.pth
 
 # ── YOLO prediction runs (regeneratable) ─────────────────────
 v2/mars_cyclegan_v2/runs/
-
-# ── Git LFS attributes (not using LFS) ──────────────────────
-.gitattributes
