@@ -1,0 +1,10 @@
+torch>=2.0
+torchvision
+pillow
+numpy
+ultralytics
+streamlit>=1.32
+opencv-python
+matplotlib
+scipy
+tqdm

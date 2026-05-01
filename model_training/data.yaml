@@ -1,0 +1,6 @@
+train: C:\Users\arpan\OneDrive\Desktop\model_training\data\train
+val: C:\Users\arpan\OneDrive\Desktop\model_training\data\valid
+test: C:\Users\arpan\OneDrive\Desktop\model_training\data\test
+
+nc: 3
+names: ['Rocks', 'Rovers', 'Tracks']

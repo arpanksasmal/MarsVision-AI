@@ -1,0 +1,76 @@
+# ══════════════════════════════════════════════════════════════
+# MarsVision AI — .gitignore
+# ══════════════════════════════════════════════════════════════
+
+# ── Entire v1 (old, not needed) ──────────────────────────────
+v1/
+
+# ── Python cache ─────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# ── Virtual environments ─────────────────────────────────────
+venv/
+.venv/
+env/
+.env/
+
+# ── IDE / OS ─────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Jupyter checkpoints ──────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── YOLO cache / augmentation artifacts ──────────────────────
+*.cache
+model_training/data/**/*.npy
+
+# ── YOLO train/valid images (huge, re-download from Roboflow) ─
+model_training/data/train/
+model_training/data/valid/
+
+# ── YOLO base pretrained weights (download from ultralytics) ──
+model_training/yolo11m.pt
+model_training/yolo11n.pt
+model_training/yolo26n.pt
+v2/mars_cyclegan_v2/yolo11n.pt
+v2/mars_cyclegan_v2/yolo26n.pt
+
+# ── YOLO last.pt (best.pt is enough) ────────────────────────
+model_training/training_results/*/weights/last.pt
+
+# ── CycleGAN training images (download from Kaggle/NASA) ─────
+v2/mars_cyclegan_v2/data/trainA/*.jpg
+v2/mars_cyclegan_v2/data/trainB/*.jpg
+v2/mars_cyclegan_v2/data/testA/*.jpg
+v2/mars_cyclegan_v2/data/testB/*.jpg
+
+# ── CycleGAN results (regeneratable from checkpoint) ─────────
+v2/mars_cyclegan_v2/results/
+
+# ── CycleGAN checkpoints — ALL via git ───────────────────────
+# epoch_050.pth is 324 MB (over GitHub 100 MB limit)
+# Upload via GitHub Releases instead
+v2/mars_cyclegan_v2/checkpoints/epoch_010.pth
+v2/mars_cyclegan_v2/checkpoints/epoch_020.pth
+v2/mars_cyclegan_v2/checkpoints/epoch_030.pth
+v2/mars_cyclegan_v2/checkpoints/epoch_040.pth
+v2/mars_cyclegan_v2/checkpoints/epoch_050.pth
+
+# ── YOLO prediction runs (regeneratable) ─────────────────────
+v2/mars_cyclegan_v2/runs/
+
+# ── Git LFS attributes (not using LFS) ──────────────────────
+.gitattributes

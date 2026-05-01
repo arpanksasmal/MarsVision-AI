@@ -1,0 +1,2 @@
+Put ~100 simulated test images here
+Generate: python scripts/generate_sim_terrain.py --n_images 100 --output data/testA

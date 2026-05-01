@@ -1,0 +1,3 @@
+Put real NASA rover images here (Domain B)
+Download from: https://data.nasa.gov/dataset/ai4mars-...
+or Kaggle: https://www.kaggle.com/datasets/yash92328/ai4mars-terrainaware-autonomous-driving-on-mars
